@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/fd/RMS_Titanic_3.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding-top: 50px;
+        }
+        .result-box {
+            background: rgba(0, 0, 0, 0.6);
+            display: inline-block;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        .survived {
+            color: lightgreen;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .died {
+            color: red;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        a {
+            display: block;
+            margin-top: 20px;
+            color: yellow;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-box">
+        <h1>Prediction Result</h1>
+        {% if survived == 1 %}
+            <p class="survived">Chances for Survival Get well soon 💖</p>
+        {% else %}
+            <p class="died">Less chance to survival Rest in peace 🕊️</p>
+        {% endif %}
+        <a href="/">Try again</a>
+    </div>
+</body>
+</html>
